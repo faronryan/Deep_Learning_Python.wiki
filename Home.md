@@ -7,3 +7,4 @@ The input is dense or sparse vectors, each of which represents a point in the Eu
 In this notebook, I walk through the implementation of a pretty cool demo I saw online. We can call this example "in search of similar shoes", give that we won't use labels but classifying images of shoes in 1-dimensional vector space and finding their nearest neighbor (similar shoes). 
 
 Below is a quick snapshot of the first few sections in my notebook:
+[[https://github.com/faronryan/Deep_Learning_Python/blob/master/Deep_Learning_Python/images/section1.png|alt=Section 1]]
