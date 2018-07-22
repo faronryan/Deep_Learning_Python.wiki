@@ -11,3 +11,11 @@ Below is a quick snapshot of the first few sections in my notebook. As you can s
 
 In section 3 you will notice that I have a helper function to plot my images (input and results).
 [[https://github.com/faronryan/Deep_Learning_Python/blob/master/images/section3.png|alt=Section 3]]
+
+The brunt of the work is performed in section 4. Here we define or model (BucketedRandomProjectionLSH) with pre-defined default inputs. Fit our candidates (other shoes from our shoe repository) to our model and make a request to the model by calling approxNearestNeighbors function. This will retrieve the top 5 shoes closest (similar image composition in a 1-dimensional vector space) to our shoe of interest (key).
+[[https://github.com/faronryan/Deep_Learning_Python/blob/master/images/section5.png|alt=Section 5]]
+
+The rest of the notebook is the plotting of the shoe of interest and displaying the results (top 5 candidates).
+[[https://github.com/faronryan/Deep_Learning_Python/blob/master/images/section6.png|alt=Section 6]]
+
+<b>Note:</b> You will notice that my shoe database is located on my local file system. You can download the 50k shoe image repository from http://vision.cs.utexas.edu/projects/finegrained/utzap50k/ (Academic use only). 
